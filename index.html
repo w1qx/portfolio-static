@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Waleed Khalid - DevOps Engineer specializing in Docker, CI/CD, Cloud Infrastructure, and Automation">
+    <meta name="keywords" content="DevOps, Docker, Kubernetes, CI/CD, Cloud, AWS, Terraform, GitHub Actions">
+    <title>Waleed Khalid | DevOps Engineer</title>
+    
+    <!-- Preload pixel font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Boot Sequence Overlay -->
+    <div id="boot-screen" class="overlay active">
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <span class="terminal-title">waleed@devops:~</span>
+            </div>
+            <div class="terminal-body">
+                <pre id="boot-text"></pre>
+                <span class="cursor blink">█</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- File Browser Overlay -->
+    <div id="file-browser" class="overlay">
+        <div class="file-browser-window">
+            <div class="terminal-header">
+                <span class="terminal-title">📁 ~/home/waleed</span>
+            </div>
+            <div class="file-browser-body">
+                <div class="file-item" id="portfolio-file" tabindex="0">
+                    <div class="file-icon">
+                        <div class="folder-icon">
+                            <span class="pixel-folder">📂</span>
+                        </div>
+                    </div>
+                    <div class="file-name">waleed_portfolio</div>
+                    <div class="file-hint">[ENTER or CLICK to open]</div>
+                </div>
+            </div>
+            <div class="scanlines"></div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay (after clicking file) -->
+    <div id="loading-screen" class="overlay">
+        <div class="loading-terminal">
+            <pre id="loading-text"></pre>
+            <div class="loading-bar">
+                <div class="loading-progress" id="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Portfolio Content -->
+    <main id="main-content" class="hidden">
+        <div class="scanlines-overlay"></div>
+        
+        <!-- Header / Hero Section -->
+        <header class="hero-section">
+            <div class="container">
+                <!-- 3D DevOps Badge -->
+                <div class="devops-badge-container">
+                    <div class="devops-badge">
+                        <div class="badge-face badge-front">
+                            <span class="badge-icon">⚙</span>
+                            <span class="badge-text">DevOps</span>
+                        </div>
+                        <div class="badge-face badge-back">
+                            <span class="badge-icon">🔧</span>
+                            <span class="badge-text">CI/CD</span>
+                        </div>
+                        <div class="badge-face badge-left">
+                            <span class="badge-icon">🐳</span>
+                            <span class="badge-text">Docker</span>
+                        </div>
+                        <div class="badge-face badge-right">
+                            <span class="badge-icon">☸</span>
+                            <span class="badge-text">K8s</span>
+                        </div>
+                        <div class="badge-face badge-top">
+                            <span class="badge-icon">☁</span>
+                            <span class="badge-text">Cloud</span>
+                        </div>
+                        <div class="badge-face badge-bottom">
+                            <span class="badge-icon">📊</span>
+                            <span class="badge-text">Monitor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-content">
+                    <p class="greeting pixel-text">$ echo "Hello, I'm"</p>
+                    <h1 class="name glitch" data-text="Waleed Khalid">Waleed Khalid</h1>
+                    <p class="title pixel-text">
+                        <span class="prompt">&gt;</span> DevOps Engineer | Cloud & Infrastructure | CI/CD
+                    </p>
+                    <p class="subtitle pixel-text">
+                        <span class="prompt">&gt;</span> Docker | GitHub Actions | Automation | System Design
+                    </p>
+                    <p class="tagline terminal-text">
+                        <span class="comment"># I love turning messy deployments into smooth,</span><br>
+                        <span class="comment"># observable and scalable systems.</span>
+                    </p>
+                </div>
+
+                <div class="scroll-indicator">
+                    <span class="scroll-text">[ scroll down ]</span>
+                    <span class="scroll-arrow">▼</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="prompt">$</span> cat about.txt
+                </h2>
+                <div class="about-content terminal-box">
+                    <p class="pixel-text">
+                        I'm a <span class="highlight">DevOps Engineer</span> proficient in Docker, CI/CD, and Cloud Infrastructure with a focus on automation, observability, and reliability.
+                    </p>
+                    <p class="pixel-text">
+                        I enjoy building pipelines, containerized workflows, and scalable infra — and collaborating closely with teams to <span class="highlight">ship faster, safer</span>.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Section -->
+        <section id="tech-stack" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="prompt">$</span> ls -la ~/tools/
+                </h2>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <div class="tech-icon pixel-icon">🐳</div>
+                        <span class="tech-name">Docker</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon pixel-icon">☸</div>
+                        <span class="tech-name">Kubernetes</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon pixel-icon">⚡</div>
+                        <span class="tech-name">GitHub Actions</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon pixel-icon">☁</div>
+                        <span class="tech-name">AWS</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon pixel-icon">🏗</div>
+                        <span class="tech-name">Terraform</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon pixel-icon">🔧</div>
+                        <span class="tech-name">Jenkins</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon pixel-icon">📊</div>
+                        <span class="tech-name">Prometheus</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon pixel-icon">📈</div>
+                        <span class="tech-name">Grafana</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon pixel-icon">🐧</div>
+                        <span class="tech-name">Linux</span>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon pixel-icon">🌐</div>
+                        <span class="tech-name">Nginx</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="prompt">$</span> ./list_projects.sh --format=human
+                </h2>
+                <p class="section-subtitle pixel-text">
+                    <span class="comment"># Reliable delivery, real products.</span>
+                </p>
+
+                <div class="projects-grid">
+                    <!-- Project 1: mulhem -->
+                    <article class="project-card decode-text" data-decoded="false">
+                        <div class="project-header">
+                            <h3 class="project-title" data-original="mulhem — Arabic Sentiment Analysis">
+                                <span class="encoded">$ cat project_01.dat | decode</span>
+                            </h3>
+                            <div class="project-tags">
+                                <span class="tag">Docker</span>
+                                <span class="tag">CI/CD</span>
+                                <span class="tag">NLP</span>
+                                <span class="tag">Python</span>
+                            </div>
+                        </div>
+                        <p class="project-description" data-original="AI-powered sentiment analysis platform for Arabic text. Role: CI/CD, backend, teamwork (2025)">
+                            <span class="encoded">Decrypting...</span>
+                        </p>
+                        <a href="#" class="project-link pixel-btn">
+                            <span class="prompt">&gt;</span> View Project
+                        </a>
+                    </article>
+
+                    <!-- Project 2: Al-Bayan -->
+                    <article class="project-card decode-text" data-decoded="false">
+                        <div class="project-header">
+                            <h3 class="project-title" data-original="Al-Bayan Institutes Platform">
+                                <span class="encoded">$ cat project_02.dat | decode</span>
+                            </h3>
+                            <div class="project-tags">
+                                <span class="tag">Kubernetes</span>
+                                <span class="tag">Terraform</span>
+                                <span class="tag">AWS</span>
+                                <span class="tag">React</span>
+                            </div>
+                        </div>
+                        <p class="project-description" data-original="All-in-one academic system for educational institutions. Role: DevOps, CI/CD, Agile (2025)">
+                            <span class="encoded">Decrypting...</span>
+                        </p>
+                        <a href="#" class="project-link pixel-btn">
+                            <span class="prompt">&gt;</span> View Project
+                        </a>
+                    </article>
+
+                    <!-- Project 3: moqen -->
+                    <article class="project-card decode-text" data-decoded="false">
+                        <div class="project-header">
+                            <h3 class="project-title" data-original="moqen — Hanafi Fiqh Knowledge Base">
+                                <span class="encoded">$ cat project_03.dat | decode</span>
+                            </h3>
+                            <div class="project-tags">
+                                <span class="tag">Nginx</span>
+                                <span class="tag">Docker</span>
+                                <span class="tag">CI/CD</span>
+                                <span class="tag">Node.js</span>
+                            </div>
+                        </div>
+                        <p class="project-description" data-original="Production web platform for Islamic Fiqh knowledge. Role: DevOps, env, Nginx, CI/CD (2025)">
+                            <span class="encoded">Decrypting...</span>
+                        </p>
+                        <a href="#" class="project-link pixel-btn">
+                            <span class="prompt">&gt;</span> View Project
+                        </a>
+                    </article>
+
+                    <!-- Project 4: pageFolio -->
+                    <article class="project-card decode-text" data-decoded="false">
+                        <div class="project-header">
+                            <h3 class="project-title" data-original="pageFolio — Landing Page Builder">
+                                <span class="encoded">$ cat project_04.dat | decode</span>
+                            </h3>
+                            <div class="project-tags">
+                                <span class="tag">Next.js</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">Tailwind</span>
+                                <span class="tag">Vercel</span>
+                            </div>
+                        </div>
+                        <p class="project-description" data-original="Dynamic landing page builder with API-driven updates. Role: DevOps, env, Nginx (2025)">
+                            <span class="encoded">Decrypting...</span>
+                        </p>
+                        <a href="#" class="project-link pixel-btn">
+                            <span class="prompt">&gt;</span> View Project
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="prompt">$</span> systemctl list-units --type=service
+                </h2>
+                <p class="section-subtitle pixel-text">
+                    <span class="comment"># DevOps services I offer</span>
+                </p>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">⚙</div>
+                        <h3 class="service-title">CI/CD Pipelines</h3>
+                        <p class="service-desc">Designing automated build, test, and deploy workflows with GitHub Actions and modern tooling.</p>
+                        <span class="service-status">[ACTIVE]</span>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🐳</div>
+                        <h3 class="service-title">Containers & Orchestration</h3>
+                        <p class="service-desc">Docker containerization and Kubernetes orchestration for scalable applications.</p>
+                        <span class="service-status">[ACTIVE]</span>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🌐</div>
+                        <h3 class="service-title">Reverse Proxy & Edge</h3>
+                        <p class="service-desc">Nginx configuration, SSL, routing, and performance-focused reverse proxy setups.</p>
+                        <span class="service-status">[ACTIVE]</span>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">☁</div>
+                        <h3 class="service-title">Cloud & IaC</h3>
+                        <p class="service-desc">Cloud fundamentals (AWS/Azure) and Infrastructure as Code with Terraform.</p>
+                        <span class="service-status">[ACTIVE]</span>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">📊</div>
+                        <h3 class="service-title">Observability & Reliability</h3>
+                        <p class="service-desc">Metrics, logs, dashboards, and reliability practices for production-ready systems.</p>
+                        <span class="service-status">[ACTIVE]</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="prompt">$</span> ./contact.sh --send-message
+                </h2>
+                <div class="contact-content terminal-box">
+                    <p class="contact-heading pixel-text">Let's work together.</p>
+                    <p class="contact-text pixel-text">
+                        Have a role or project where DevOps can accelerate delivery? <span class="highlight">I'd love to help.</span>
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:contact@waleed.dev" class="contact-link pixel-btn">
+                            <span class="prompt">&gt;</span> Email Me
+                        </a>
+                        <a href="https://github.com/waleed" class="contact-link pixel-btn" target="_blank" rel="noopener">
+                            <span class="prompt">&gt;</span> GitHub
+                        </a>
+                        <a href="https://linkedin.com/in/waleed" class="contact-link pixel-btn" target="_blank" rel="noopener">
+                            <span class="prompt">&gt;</span> LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <p class="footer-text pixel-text">
+                    <span class="comment"># © 2025 Waleed Khalid. Built with ❤ and DevOps principles.</span>
+                </p>
+                <p class="footer-text pixel-text">
+                    <span class="prompt">$</span> exit 0
+                </p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
